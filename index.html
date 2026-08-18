@@ -28,7 +28,7 @@ h1,h2{line-height:1.25}code{background:#f2f3f5;padding:2px 5px;border-radius:4px
 <p>When the user opens the Ping feature, Netyra makes network connections to measure TCP latency and queries <code>ipwho.is</code> to display the public IP address and internet service provider information. The remote service necessarily receives network request information such as the user's public IP address.</p>
 
 <h2>Bug reports</h2>
-<p>The user may voluntarily create a bug report containing an email address, subject, description and, only if explicitly inserted by the user, a limited technical diagnostic log. Netyra redacts Wi-Fi SSIDs from that log before insertion. The report is handed to the user's selected email application or webmail service, where the user controls whether it is sent.</p>
+<p>The user may voluntarily create a bug report containing an email address, subject, description, app version, Android version, device manufacturer/model and, only if explicitly inserted by the user, a limited technical diagnostic log. Netyra redacts Wi-Fi SSIDs from that log before insertion. The report is handed to the user's selected email application or webmail service, where the user controls whether it is sent.</p>
 <p>Passwords, Wi-Fi QR contents, BSSIDs, backup passwords and search text are not intentionally included in the diagnostic log.</p>
 
 <h2>Sharing Wi-Fi credentials</h2>
@@ -41,16 +41,17 @@ h1,h2{line-height:1.25}code{background:#f2f3f5;padding:2px 5px;border-radius:4px
 <p>Netyra may request nearby Wi-Fi/device permissions and precise location permission because Android classifies Wi-Fi scan results and SSID access as location-sensitive. Netyra does not request background location and does not use precise location permission to obtain or store GPS coordinates.</p>
 
 <h2>Data retention and deletion</h2>
-<p>Wi-Fi credentials and local app data remain on the device until the user deletes them, clears the app's data, or uninstalls the app. Temporary shared QR images in the private cache are cleared on a later cold start and may also be removed by Android. Netyra has no user account or developer-hosted credential database.</p>
+<p>Wi-Fi credentials and local app data remain on the device until the user deletes them, clears the app's data, or uninstalls the app. Temporary shared QR images in the private cache are cleared on a later cold start and may also be removed by Android. Netyra has no user account or developer-hosted credential database. Data sent through external apps or services is subject to those services' retention practices. To request deletion of a bug report received by Okanid Dev, email <a href="mailto:netyrawifiskey@gmail.com">netyrawifiskey@gmail.com</a> with enough information to identify the report.</p>
 
 <h2>Third-party services</h2>
-<p>Features may interact with Google Play services for Google Code Scanner, <code>ipwho.is</code> for public IP/ISP lookup, the user's chosen email/webmail service for bug reports, and apps selected through Android's Share Sheet. Those services may process data under their own privacy policies.</p>
+<p>Features may interact with Google Play services for Google Code Scanner, <a href="https://ipwhois.io/privacy"><code>ipwho.is</code></a> for public IP/ISP lookup, the user's chosen email/webmail service for bug reports, and apps selected through Android's Share Sheet.</p>
+<p>Google states that Code Scanner keeps scan images and results on-device, while ML Kit may send device/app information, identifiers, performance metrics, feature events and errors to Google for diagnostics and usage analytics. Google states that these metrics are encrypted in transit and are not shared with third parties. Other external services may process data under their own privacy policies.</p>
 
 <h2>Security</h2>
 <p>Netyra uses Android Keystore-backed authenticated encryption for saved Wi-Fi passwords, password-based authenticated encryption for portable backups, secure-window protection for sensitive screens, and Android sensitive-clipboard handling where supported.</p>
 
 <h2>Children</h2>
-<p>Netyra is a general utility and is not specifically designed for children.</p>
+<p>Netyra is intended for adults aged 18 and over and is not designed for children.</p>
 
 <h2>Changes</h2>
 <p>This policy may be updated when Netyra's features or data practices change. The current effective date will be shown on this page.</p>
