@@ -13,7 +13,7 @@ h1,h2{line-height:1.25}code{background:#f2f3f5;padding:2px 5px;border-radius:4px
 </head>
 <body>
 <h1>Netyra: WiFi SKEY - Privacy Policy</h1>
-<p><strong>Effective date:</strong> August 18, 2026<br>
+<p><strong>Effective date:</strong> August 19, 2026<br>
 <strong>Developer:</strong> Okanid Dev<br>
 <strong>Contact:</strong> <a href="mailto:netyrawifiskey@gmail.com">netyrawifiskey@gmail.com</a></p>
 
@@ -27,6 +27,17 @@ h1,h2{line-height:1.25}code{background:#f2f3f5;padding:2px 5px;border-radius:4px
 <h2>Network utility requests</h2>
 <p>When the user opens the Ping feature, Netyra makes network connections to measure TCP latency and queries <code>ipwho.is</code> to display the public IP address and internet service provider information. The remote service necessarily receives network request information such as the user's public IP address.</p>
 
+<h2>Advertising and privacy choices</h2>
+<p>Netyra includes Google Mobile Ads SDK 25.4.0 and Google User Messaging Platform (UMP) SDK 4.0.0. For users who have not purchased ad removal, a banner may be shown only on the non-modal main screen. Ads are not shown in credential details, password or QR dialogs, Backup, bug reports, Nearby, Ping, Settings, or purchase screens.</p>
+<p>Google states that the Mobile Ads SDK automatically collects and shares IP address (which may estimate approximate location), user product interactions, diagnostics, and device/account identifiers including advertising ID and app set ID. Google states that it uses this data for advertising, analytics, and fraud prevention and that the data is encrypted in transit. Netyra does not send Wi-Fi passwords, SSIDs, QR contents, backup contents, bug reports, search text, or precise coordinates to the ads SDK.</p>
+<p>UMP is used to request consent where required and provide applicable privacy choices. Ad requests and Mobile Ads initialization are allowed only when UMP reports <code>canRequestAds</code> and the user does not have the verified ad-removal entitlement. A cached entitlement for a previously verified purchaser suppresses ad requests while ownership is restored.</p>
+<p>Netyra is intended for adults aged 18 and over. Ad requests are configured as not child-directed and not directed to users under the age of consent, with a maximum ad content rating of <code>PG</code>.</p>
+<p>See <a href="https://developers.google.com/admob/android/privacy/play-data-disclosure">Google's advertising data disclosure</a> and <a href="https://policies.google.com/privacy">Google Privacy Policy</a> for more information.</p>
+
+<h2>Optional purchase</h2>
+<p>Netyra offers the Google Play Billing product <code>remove_ads</code>, an optional one-time, non-consumable purchase. It is not a subscription. All functionality remains free; the purchase only removes ads permanently for the purchasing Google Play account. The planned US base price is $4.99, but the actual localized price displayed by Google Play applies.</p>
+<p>Netyra receives the product ID, purchase status/token, and acknowledgement information needed to verify and restore the entitlement. Netyra does not receive card, bank, or other payment credentials. Purchases are acknowledged, never consumed, and queried through Google Play on startup and resume. A local verified entitlement is cached for continuity, while Google Play remains authoritative. Ownership can be restored through Google Play after reinstall when using the purchasing account. Google processes payment information under its own terms and <a href="https://payments.google.com/legaldocument?family=0.privacynotice&amp;hl=en">privacy notice</a>.</p>
+
 <h2>Bug reports</h2>
 <p>The user may voluntarily create a bug report containing an email address, subject, description, app version, Android version, device manufacturer/model and, only if explicitly inserted by the user, a limited technical diagnostic log. Netyra redacts Wi-Fi SSIDs from that log before insertion. The report is handed to the user's selected email application or webmail service, where the user controls whether it is sent.</p>
 <p>Passwords, Wi-Fi QR contents, BSSIDs, backup passwords and search text are not intentionally included in the diagnostic log.</p>
@@ -38,14 +49,14 @@ h1,h2{line-height:1.25}code{background:#f2f3f5;padding:2px 5px;border-radius:4px
 <p>Netyra can export a password-encrypted backup file at the user's request to a location selected through Android's document picker. Netyra does not automatically upload backup files.</p>
 
 <h2>Permissions</h2>
-<p>Netyra may request nearby Wi-Fi/device permissions and precise location permission because Android classifies Wi-Fi scan results and SSID access as location-sensitive. Netyra does not request background location and does not use precise location permission to obtain or store GPS coordinates.</p>
+<p>Netyra may request nearby Wi-Fi/device permissions and precise location permission because Android classifies Wi-Fi scan results and SSID access as location-sensitive. Netyra does not request background location and does not use precise location permission to obtain or store GPS coordinates or provide precise coordinates to advertising. Separately, Google Mobile Ads may infer approximate location from the device's IP address.</p>
 
 <h2>Data retention and deletion</h2>
-<p>Wi-Fi credentials and local app data remain on the device until the user deletes them, clears the app's data, or uninstalls the app. Temporary shared QR images in the private cache are cleared on a later cold start and may also be removed by Android. Netyra has no user account or developer-hosted credential database. Data sent through external apps or services is subject to those services' retention practices. To request deletion of a bug report received by Okanid Dev, email <a href="mailto:netyrawifiskey@gmail.com">netyrawifiskey@gmail.com</a> with enough information to identify the report.</p>
+<p>Wi-Fi credentials and local app data remain on the device until the user deletes them, clears the app's data, or uninstalls the app. The verified ad-removal entitlement cache remains locally until app data is cleared or the app is uninstalled; Google Play retains authoritative purchase records under its own practices. Temporary shared QR images in the private cache are cleared on a later cold start and may also be removed by Android. Netyra has no user account or developer-hosted credential database. Data sent through external apps or services is subject to those services' retention practices. To request deletion of a bug report received by Okanid Dev, email <a href="mailto:netyrawifiskey@gmail.com">netyrawifiskey@gmail.com</a> with enough information to identify the report.</p>
 
 <h2>Third-party services</h2>
-<p>Features may interact with Google Play services for Google Code Scanner, <a href="https://ipwhois.io/privacy"><code>ipwho.is</code></a> for public IP/ISP lookup, the user's chosen email/webmail service for bug reports, and apps selected through Android's Share Sheet.</p>
-<p>Google states that Code Scanner keeps scan images and results on-device, while ML Kit may send device/app information, identifiers, performance metrics, feature events and errors to Google for diagnostics and usage analytics. Google states that these metrics are encrypted in transit and are not shared with third parties. Other external services may process data under their own privacy policies.</p>
+<p>Features may interact with Google Play services for Google Code Scanner and Billing, Google Mobile Ads and UMP, <a href="https://ipwhois.io/privacy"><code>ipwho.is</code></a> for public IP/ISP lookup, the user's chosen email/webmail service for bug reports, and apps selected through Android's Share Sheet.</p>
+<p>Google states that Code Scanner keeps scan images and results on-device, while ML Kit may send device/app information, identifiers, performance metrics, feature events and errors to Google for diagnostics and usage analytics. Google states that these ML Kit metrics are encrypted in transit and are not shared with third parties. This is separate from the Mobile Ads collection and sharing described above. Other external services may process data under their own privacy policies.</p>
 
 <h2>Security</h2>
 <p>Netyra uses Android Keystore-backed authenticated encryption for saved Wi-Fi passwords, password-based authenticated encryption for portable backups, secure-window protection for sensitive screens, and Android sensitive-clipboard handling where supported.</p>
