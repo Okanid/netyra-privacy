@@ -52,8 +52,14 @@ h1,h2{line-height:1.25}code{background:#f2f3f5;padding:2px 5px;border-radius:4px
 <h2>Permissions</h2>
 <p>Netyra may request nearby Wi-Fi/device permissions and precise location permission because Android classifies Wi-Fi scan results and SSID access as location-sensitive. Netyra does not request background location and does not use precise location permission to obtain or store GPS coordinates or provide precise coordinates to advertising. Separately, Google Mobile Ads may infer approximate location from the device's IP address.</p>
 
-<h2>Data retention and deletion</h2>
-<p>Wi-Fi credentials and local app data remain on the device until the user deletes them, clears the app's data, or uninstalls the app. The verified ad-removal entitlement cache remains locally until app data is cleared or the app is uninstalled; Google Play retains authoritative purchase records under its own practices. Temporary shared QR images in the private cache are cleared on a later cold start and may also be removed by Android. Netyra has no user account or developer-hosted credential database. Data sent through external apps or services is subject to those services' retention practices. To request deletion of a bug report received by Okanid Dev, email <a href="mailto:netyrawifiskey@gmail.com">netyrawifiskey@gmail.com</a> with enough information to identify the report.</p>
+<h2 id="data-deletion">Data retention and deletion</h2>
+<p>Netyra has no user account or developer-hosted credential database. To delete app-controlled data:</p>
+<ol>
+<li>Delete an individual saved network from its details screen in Netyra.</li>
+<li>To delete all local Netyra data, use Android <strong>Settings → Apps → Netyra → Storage → Clear data</strong>, or uninstall Netyra. This immediately removes app-controlled Wi-Fi records, encrypted passwords, settings, and the local ad-removal entitlement cache from the device.</li>
+<li>To request deletion of a bug report previously sent to Okanid Dev, email <a href="mailto:netyrawifiskey@gmail.com?subject=Netyra%20data%20deletion%20request">netyrawifiskey@gmail.com</a> with the subject <strong>Netyra data deletion request</strong>. Include the sender email, approximate date, and report subject needed to identify it. Okanid Dev will delete the identifiable report email, description, attached app/device metadata, and any inserted diagnostic log within 30 days, unless retention is required by law or to address fraud, abuse, or security.</li>
+</ol>
+<p>Temporary shared QR images in the app's private cache are cleared on a later cold start and may also be removed by Android. User-created backup files and copies shared to other apps must be deleted by the user from their chosen storage location or receiving service. Google Play retains authoritative purchase records, and Google or other user-selected services retain data under their own policies; Netyra cannot delete records controlled by those services.</p>
 
 <h2>Third-party services</h2>
 <p>Features may interact with Google Play services for Google Code Scanner and Billing, Google Mobile Ads and UMP, <a href="https://ipwhois.io/privacy"><code>ipwho.is</code></a> for public IP/ISP lookup, the user's chosen email/webmail service for bug reports, and apps selected through Android's Share Sheet.</p>
